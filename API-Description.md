@@ -1,7 +1,7 @@
 # Welcome to the API Description Page
 
 ## 1. Route List
-**Request**: /routes   
+**Request**: /routes  
 **Method**: GET  
 **Response**:  
 ``` json
@@ -21,6 +21,7 @@
 ```
 ## 2. Route Info
 **Request**: /{route_id}  
+**Examples**: /39  
 **METHOD**: GET  
 **Response**:
 ```json
@@ -31,6 +32,7 @@
 ```
 ### 3. Station list
 **Request**: /{route_id}-{direction_id}  
+**Example**: /68-0, /68-1  
 **Response**:
 ```json
 {
@@ -65,7 +67,8 @@
 ```
 
 ## 4. StopTime
-**Request**: /stoptime/{routes_id}-{direction{stop_id}  
+**Request**: /stoptime/{routes_id}-{direction}-{stop_id}  
+**Example**: /stoptime/68-0-1  
 **Response**:
 ```json
 {
@@ -89,6 +92,7 @@
 
 ## 5.Trip
 **Request**: /trip/{route_id}-{direction_id}  
+**Example**: /trip/68-0  
 **Response**:
 ```json
 {
