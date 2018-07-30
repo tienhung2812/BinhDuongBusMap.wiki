@@ -20,7 +20,7 @@ Current testing domain page: https://kazebusmap.herokuapp.com/routes
 }  
 ```
 ## 2. Route Info
-**Request**: /{route_id}  
+**Request**: /route/{route_id}  
 **Examples**: /39  
 **METHOD**: GET  
 **Response**:
