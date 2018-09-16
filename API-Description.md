@@ -31,7 +31,7 @@ Current testing domain page: https://kazebusmap.herokuapp.com/routes
 }
 ```
 ### 3. Station list
-**Request**: /{route_id}-{direction_id}  
+**Request**: /stops/{route_id}-{direction_id}  
 **Example**: /68-0, /68-1  
 **Response**:
 ```json
